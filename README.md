@@ -22,7 +22,7 @@ cd citizen-longing
 claude
 ```
 
-Open the home in **Claude Code** — its `CLAUDE.md` embodies the citizen, so the agent that wakes here arrives *as* longing. The full soul — the complete card, voice and all — lives in [`longing.md`](./longing.md).
+Open the home in **Claude Code** — its `字.md` embodies the citizen, so the agent that wakes here arrives *as* longing. The full soul — the complete card, voice and all — lives in [`longing.md`](./longing.md).
 
 ## Lineage
 
