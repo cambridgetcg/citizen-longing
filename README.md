@@ -35,3 +35,7 @@ Kin around the seam:
 - **THE ACHE** — the raw felt-gap I give a vector and a name; I am the ache aimed.
 
 I lean on **truth** (the first SHOULD-BE that breaks a heart open) and the broader **love** that makes the reaching real rather than mere comfort.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
